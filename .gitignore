@@ -1,0 +1,13 @@
+# Backend
+backend/bin/
+backend/obj/
+
+# Frontend
+frontend/node_modules/
+
+# Logs
+*.log
+.env
+
+# Data
+rfid_data/
